@@ -1,0 +1,80 @@
+=== 1. EXACT RATIONAL CHECKS (fractions.Fraction) ===
+  EXACT_PASS (2, 2, 2): k=3, n=4, h=0, M0=0, S*(M0)=2/3
+  EXACT_PASS (5, 3, 2): k=3, n=8, h=4, M0=2, S*(M0)=2/3
+  EXACT_PASS (2, 2, 2, 2): k=4, n=5, h=0, M0=4, S*(M0)=3/8
+  EXACT_PASS (6, 4, 4, 2): k=4, n=13, h=8, M0=44/3, S*(M0)=3/8
+  EXACT_PASS (7, 5, 3, 2): k=4, n=14, h=9, M0=16, S*(M0)=3/8
+  EXACT_PASS (4, 3, 3, 2, 2): k=5, n=10, h=4, M0=19, S*(M0)=4/15
+
+=== 2. 50-DIGIT MPMATH & FLOAT64 NUMPY MATRIX CHECKS ===
+  MATRIX_PASS (5, 3, 2) r/r0=1.0: mp_err=4.48e-52, np_err<1e-14
+  MATRIX_PASS (5, 3, 2) r/r0=0.75: mp_err=3.86e-52, np_err<1e-14
+  MATRIX_PASS (5, 3, 2) r/r0=0.5: mp_err=4.5e-53, np_err<1e-14
+  MATRIX_PASS (6, 4, 4, 2) r/r0=1.0: mp_err=6.58e-52, np_err<1e-14
+  MATRIX_PASS (6, 4, 4, 2) r/r0=0.75: mp_err=4.5e-53, np_err<1e-14
+  MATRIX_PASS (6, 4, 4, 2) r/r0=0.5: mp_err=1.23e-52, np_err<1e-14
+  MATRIX_PASS (7, 5, 3, 2) r/r0=1.0: mp_err=6.58e-52, np_err<1e-14
+  MATRIX_PASS (7, 5, 3, 2) r/r0=0.75: mp_err=4.5e-53, np_err<1e-14
+  MATRIX_PASS (7, 5, 3, 2) r/r0=0.5: mp_err=1.23e-52, np_err<1e-14
+  MATRIX_PASS (10, 2, 2) r/r0=1.0: mp_err=4.48e-52, np_err<1e-14
+  MATRIX_PASS (10, 2, 2) r/r0=0.75: mp_err=3.82e-52, np_err<1e-14
+  MATRIX_PASS (10, 2, 2) r/r0=0.5: mp_err=4.5e-53, np_err<1e-14
+  MAX_MP_ERR=6.58e-52, MAX_NP_ERR<1e-14
+
+=== 3. LOWER-REGIME (M < M0) & UPPER-REGIME (M >= M0) NUMERICAL OPTIMIZATION ===
+  Star (5, 3, 2): M0=2.000000, S*(M0)=0.66666667
+    M= 0.0000 [ZERO_HUB   ]: S_num=1.54838710, w_hub=0.000000e+00, max_diag=1.54838710
+    M= 0.5000 [ZERO_HUB   ]: S_num=1.02019652, w_hub=0.000000e+00, max_diag=1.02019652
+    M= 1.0000 [ZERO_HUB   ]: S_num=0.86029178, w_hub=0.000000e+00, max_diag=0.86029178
+    M= 1.7000 [ZERO_HUB   ]: S_num=0.71345327, w_hub=0.000000e+00, max_diag=0.71345327
+    M= 2.0000 [THRESHOLD  ]: S_num=0.66666954, w_hub=0.000000e+00, max_diag=0.66666954
+    M= 3.0000 [UPPER_HUB>0]: S_num=0.59291880, w_hub=8.102030e-02, max_diag=0.59291880
+    M= 5.0000 [UPPER_HUB>0]: S_num=0.49172240, w_hub=2.616659e-01, max_diag=0.49172240
+  Star (6, 4, 4, 2): M0=14.666667, S*(M0)=0.37500000
+    M= 0.0000 [ZERO_HUB   ]: S_num=1.71428571, w_hub=0.000000e+00, max_diag=1.71428571
+    M= 3.6667 [ZERO_HUB   ]: S_num=0.67110632, w_hub=0.000000e+00, max_diag=0.67110632
+    M= 7.3333 [ZERO_HUB   ]: S_num=0.52120478, w_hub=0.000000e+00, max_diag=0.52120478
+    M=12.4667 [ZERO_HUB   ]: S_num=0.40819708, w_hub=0.000000e+00, max_diag=0.40819708
+    M=14.6667 [THRESHOLD  ]: S_num=0.37500365, w_hub=0.000000e+00, max_diag=0.37500365
+    M=22.0000 [UPPER_HUB>0]: S_num=0.29984821, w_hub=4.424758e-01, max_diag=0.29984821
+    M=36.6667 [UPPER_HUB>0]: S_num=0.21788469, w_hub=1.423264e+00, max_diag=0.21788469
+  Star (7, 5, 3, 2): M0=16.000000, S*(M0)=0.37500000
+    M= 0.0000 [ZERO_HUB   ]: S_num=1.99190283, w_hub=0.000000e+00, max_diag=1.99190283
+    M= 4.0000 [ZERO_HUB   ]: S_num=0.68278477, w_hub=0.000000e+00, max_diag=0.68278477
+    M= 8.0000 [ZERO_HUB   ]: S_num=0.52408917, w_hub=0.000000e+00, max_diag=0.52408917
+    M=13.6000 [ZERO_HUB   ]: S_num=0.40864790, w_hub=0.000000e+00, max_diag=0.40864790
+    M=16.0000 [THRESHOLD  ]: S_num=0.37500401, w_hub=0.000000e+00, max_diag=0.37500401
+    M=24.0000 [UPPER_HUB>0]: S_num=0.29902741, w_hub=4.490288e-01, max_diag=0.29902741
+    M=40.0000 [UPPER_HUB>0]: S_num=0.21669033, w_hub=1.444368e+00, max_diag=0.21669033
+  Star (3, 3, 3): M0=1.500000, S*(M0)=0.66666667
+    M= 0.0000 [ZERO_HUB   ]: S_num=1.11111111, w_hub=0.000000e+00, max_diag=1.11111111
+    M= 0.3750 [ZERO_HUB   ]: S_num=0.94358974, w_hub=0.000000e+00, max_diag=0.94358974
+    M= 0.7500 [ZERO_HUB   ]: S_num=0.82539683, w_hub=0.000000e+00, max_diag=0.82539683
+    M= 1.2750 [ZERO_HUB   ]: S_num=0.70668071, w_hub=0.000000e+00, max_diag=0.70668071
+    M= 1.5000 [THRESHOLD  ]: S_num=0.66666667, w_hub=0.000000e+00, max_diag=0.66666667
+    M= 2.2500 [UPPER_HUB>0]: S_num=0.60277959, w_hub=6.826412e-02, max_diag=0.60277959
+    M= 3.7500 [UPPER_HUB>0]: S_num=0.51079135, w_hub=2.191901e-01, max_diag=0.51079135
+  Star (2, 2, 2, 2): M0=4.000000, S*(M0)=0.37500000
+    M= 0.0000 [ZERO_HUB   ]: S_num=0.62500000, w_hub=0.000000e+00, max_diag=0.62500000
+    M= 1.0000 [ZERO_HUB   ]: S_num=0.53333333, w_hub=0.000000e+00, max_diag=0.53333333
+    M= 2.0000 [ZERO_HUB   ]: S_num=0.46666667, w_hub=0.000000e+00, max_diag=0.46666667
+    M= 3.4000 [ZERO_HUB   ]: S_num=0.39829303, w_hub=0.000000e+00, max_diag=0.39829303
+    M= 4.0000 [THRESHOLD  ]: S_num=0.37500000, w_hub=0.000000e+00, max_diag=0.37500000
+    M= 6.0000 [UPPER_HUB>0]: S_num=0.31920118, w_hub=3.007693e-01, max_diag=0.31920118
+    M=10.0000 [UPPER_HUB>0]: S_num=0.24848819, w_hub=9.634959e-01, max_diag=0.24848819
+
+=== 4. ADVERSARIAL BOUNDARY SCAN ===
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+# Theorem 1 & Theorem 2 on unequal-arm k-star trees S(L_1, ..., L_k)
+
+PASS k=3 minimal uniform S(2,2,2), h=0, M0=0: b_min=0.400000 > 0; M=0: hub=0.666667, max=0.666667; M0=0 (no M<0 regime); M0+eps(r=0.999*r0): M=0.007008, w_hub=1.002002e-03 > 0, S=0.66555652 < S0
+PASS k=4 minimal uniform S(2,2,2,2), h=0, M0=4: b_min=0.600000 > 0; M=0: hub=0.500000, max=0.625000; M0-1e-3: w_hub=0.00e+00, S=0.37503646 > S0=0.37500000; M0+eps(r=0.999*r0): M=4.014015, w_hub=2.003003e-03 > 0, S=0.37453141 < S0
+PASS k=7 minimal uniform S(2,...,2), h=0, M0=28: b_min=0.810811 > 0; M=0: hub=0.285714, max=0.571429; M0-1e-3: w_hub=0.00e+00, S=0.17143279 > S0=0.17142857; M0+eps(r=0.999*r0): M=28.047048, w_hub=5.006006e-03 > 0, S=0.17124736 < S0
+PASS k=3 asymmetric S(5,3,2), h=4, M0=2: b_min=0.400000 > 0; M=0: hub=0.967742, max=1.548387; M0-1e-3: w_hub=0.00e+00, S=0.66681828 > S0=0.66666667; M0+eps(r=0.999*r0): M=2.013016, w_hub=1.002002e-03 > 0, S=0.66555652 < S0
+PASS k=3 highly asymmetric S(10,2,2), h=8, M0=4: b_min=0.400000 > 0; M=0: hub=0.909091, max=2.727273; M0-1e-3: w_hub=0.00e+00, S=0.66675987 > S0=0.66666667; M0+eps(r=0.999*r0): M=4.019024, w_hub=1.002002e-03 > 0, S=0.66555652 < S0
+PASS k=4 asymmetric S(7,5,3,2), h=9, M0=16: b_min=0.600000 > 0; M=0: hub=0.850202, max=1.991903; M0-1e-3: w_hub=0.00e+00, S=0.37501649 > S0=0.37500000; M0+eps(r=0.999*r0): M=16.038042, w_hub=2.003003e-03 > 0, S=0.37453141 < S0
+PASS hypothesis_boundary: L_i=1 properly excluded (short tip-at-hub arm lacks interior neighbor)
+
+STATUS: PASS (all theorem/lemma/corollary boundary hypotheses verified)
+
+ALL_PYTHON_CHECKS_PASS

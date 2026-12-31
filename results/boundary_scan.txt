@@ -1,0 +1,12 @@
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+# Theorem 1 & Theorem 2 on unequal-arm k-star trees S(L_1, ..., L_k)
+
+PASS k=3 minimal uniform S(2,2,2), h=0, M0=0: b_min=0.400000 > 0; M=0: hub=0.666667, max=0.666667; M0=0 (no M<0 regime); M0+eps(r=0.999*r0): M=0.007008, w_hub=1.002002e-03 > 0, S=0.66555652 < S0
+PASS k=4 minimal uniform S(2,2,2,2), h=0, M0=4: b_min=0.600000 > 0; M=0: hub=0.500000, max=0.625000; M0-1e-3: w_hub=0.00e+00, S=0.37503646 > S0=0.37500000; M0+eps(r=0.999*r0): M=4.014015, w_hub=2.003003e-03 > 0, S=0.37453141 < S0
+PASS k=7 minimal uniform S(2,...,2), h=0, M0=28: b_min=0.810811 > 0; M=0: hub=0.285714, max=0.571429; M0-1e-3: w_hub=0.00e+00, S=0.17143279 > S0=0.17142857; M0+eps(r=0.999*r0): M=28.047048, w_hub=5.006006e-03 > 0, S=0.17124736 < S0
+PASS k=3 asymmetric S(5,3,2), h=4, M0=2: b_min=0.400000 > 0; M=0: hub=0.967742, max=1.548387; M0-1e-3: w_hub=0.00e+00, S=0.66681828 > S0=0.66666667; M0+eps(r=0.999*r0): M=2.013016, w_hub=1.002002e-03 > 0, S=0.66555652 < S0
+PASS k=3 highly asymmetric S(10,2,2), h=8, M0=4: b_min=0.400000 > 0; M=0: hub=0.909091, max=2.727273; M0-1e-3: w_hub=0.00e+00, S=0.66675987 > S0=0.66666667; M0+eps(r=0.999*r0): M=4.019024, w_hub=1.002002e-03 > 0, S=0.66555652 < S0
+PASS k=4 asymmetric S(7,5,3,2), h=9, M0=16: b_min=0.600000 > 0; M=0: hub=0.850202, max=1.991903; M0-1e-3: w_hub=0.00e+00, S=0.37501649 > S0=0.37500000; M0+eps(r=0.999*r0): M=16.038042, w_hub=2.003003e-03 > 0, S=0.37453141 < S0
+PASS hypothesis_boundary: L_i=1 properly excluded (short tip-at-hub arm lacks interior neighbor)
+
+STATUS: PASS (all theorem/lemma/corollary boundary hypotheses verified)

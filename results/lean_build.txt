@@ -1,0 +1,32 @@
+⚠ [18250/18258] Replayed StarTreeGreenMinimax.Defs
+warning: StarTreeGreenMinimax/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran StarTreeGreenMinimax.Defs:irArts
+warning: StarTreeGreenMinimax/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18258] Built StarTreeGreenMinimax.Telescoping (8.8s)
+⚠ [18254/18258] Built StarTreeGreenMinimax.Minimax (19s)
+warning: StarTreeGreenMinimax/Minimax.lean:312:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: StarTreeGreenMinimax/Minimax.lean:322:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: StarTreeGreenMinimax/Minimax.lean:312:28: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: StarTreeGreenMinimax/Minimax.lean:322:28: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18256/18258] Built StarTreeGreenMinimax (6.3s)
+Build completed successfully (18258 jobs).
+--- AXIOMS ---
+'StarTreeGreenMinimax.tree_multiplier_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarTreeGreenMinimax.star_telescoping_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarTreeGreenMinimax.exponential_kernel_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarTreeGreenMinimax.budget_threshold_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarTreeGreenMinimax.variational_minimax_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarTreeGreenMinimax.hub_zero_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- LEANCHECKER ---
+leanchecker StarTreeGreenMinimax.Defs exit 0
+leanchecker StarTreeGreenMinimax.Telescoping exit 0
+leanchecker StarTreeGreenMinimax.Minimax exit 0
+ALL_LEAN_VERIFICATION_PASSED

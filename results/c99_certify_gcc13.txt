@@ -1,0 +1,22 @@
+FMA_O0=0 FMA_O2=0
+sha256 (-O0): 9919166b6d55e51486c9151aae5bc0e5450b2dccf8f628ef5dbbca3f435ff0ca
+sha256 (-O2): 9919166b6d55e51486c9151aae5bc0e5450b2dccf8f628ef5dbbca3f435ff0ca
+sha256 (-O1 UBSan): 9919166b6d55e51486c9151aae5bc0e5450b2dccf8f628ef5dbbca3f435ff0ca
+FMA=0 -O0 == -O2 == UBSan (byte-identical digest: 9919166b6d55e51486c9151aae5bc0e5450b2dccf8f628ef5dbbca3f435ff0ca)
+PASS S(2,2,2) r=1/2 n=4 h=0 M=0/1 d=2/3 b0=2/5
+PASS S(2,2,2) r=1/3 n=4 h=0 M=11/3 d=3/8 b0=7/10
+PASS S(2,2,2) r=1/4 n=4 h=0 M=15/2 d=4/15 b0=14/17
+PASS S(5,3,2) r=1/2 n=8 h=4 M=2/1 d=2/3 b0=2/5
+PASS S(5,3,2) r=1/3 n=8 h=4 M=9/1 d=3/8 b0=7/10
+PASS S(5,3,2) r=1/4 n=8 h=4 M=33/2 d=4/15 b0=14/17
+PASS S(2,2,2,2) r=1/3 n=5 h=0 M=4/1 d=3/8 b0=3/5
+PASS S(2,2,2,2) r=1/4 n=5 h=0 M=35/4 d=4/15 b0=13/17
+PASS S(2,2,2,2) r=1/5 n=5 h=0 M=68/5 d=5/24 b0=11/13
+PASS S(6,4,4,2) r=1/3 n=13 h=8 M=44/3 d=3/8 b0=3/5
+PASS S(6,4,4,2) r=1/4 n=13 h=8 M=107/4 d=4/15 b0=13/17
+PASS S(6,4,4,2) r=1/5 n=13 h=8 M=196/5 d=5/24 b0=11/13
+PASS S(7,5,3,2) r=1/3 n=14 h=9 M=16/1 d=3/8 b0=3/5
+PASS S(7,5,3,2) r=1/4 n=14 h=9 M=29/1 d=4/15 b0=13/17
+PASS S(7,5,3,2) r=1/5 n=14 h=9 M=212/5 d=5/24 b0=11/13
+SELFTEST PASS: 1 control accepted, 4 sabotaged mutants rejected
+ALL_CERT_PASS

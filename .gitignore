@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.lake/build/
+*.log
+*.aux
+*.out
+*.toc
+*.o
+certify_o0
+certify_o2
+certify_ubsan

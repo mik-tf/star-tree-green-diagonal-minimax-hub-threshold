@@ -1,0 +1,31 @@
+{
+  "title": "Unequal-Arm k-Star Tree Green's Diagonal Minimax Hub Threshold and Complete Upper Regime",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/star-tree-green-diagonal-minimax-hub-threshold",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Let S(L_1, ..., L_k) be a discrete k-star tree (k &gt;= 3) with arm edge lengths L_i &gt;= 2 and outer tips grounded at zero. On the interior vertices V_int, the grounded Laplacian L_D perturbed by a nonnegative vertex potential w &gt;= 0 of total budget sum w_v = M has Green's matrix G(w) = (L_D + diag(w))^-1. We study the minimax diagonal problem S_*(M) = min_{w &gt;= 0, sum w_v = M} max_{v in V_int} G(w)_{vv}. Setting h = sum (L_i - 2) and r_0 = 1/(k - 1), we establish the sharp hub-funding threshold M_0 = h (k - 2)^2 / (k - 1) + k(k - 3). For every M &gt;= M_0, parameterized bijectively by r in (0, r_0], the unique global minimizer w^*(r) yields the uniform-exponential Green's kernel G(w^*(r))_{ij} = (r/(1 - r^2)) r^dist(i,j) with equal diagonal S_*(M(r)) = r/(1 - r^2), proved via positive rooted-tree multipliers b_i = 1 - deg_int(i) r^2/(1 + r^2) &gt; 0 satisfying a universal telescoping sum. For every 0 &lt;= M &lt;= M_0, every minimizer satisfies w_hub^* = 0 and S_*(M) &gt;= (k - 1)/(k(k - 2)) (strictly for M &lt; M_0), proved via a slack-hub Cauchy-Schwarz perturbation and an arm Schur-complement contradiction. Core algebraic, telescoping, inverse, lower-bound, and contradiction theorems are formalised in Lean 4 on Mathlib v4.36.0 alongside a zero-libm C99 exact rational certifier.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "discrete Green's function",
+    "grounded Laplacian",
+    "minimax optimization",
+    "star tree",
+    "M-matrices",
+    "effective resistance"
+  ],
+  "language": "eng"
+}

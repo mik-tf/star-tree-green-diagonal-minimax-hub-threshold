@@ -1,0 +1,8 @@
+import StarTreeGreenMinimax
+
+#print axioms StarTreeGreenMinimax.tree_multiplier_positivity
+#print axioms StarTreeGreenMinimax.star_telescoping_identity
+#print axioms StarTreeGreenMinimax.exponential_kernel_inverse
+#print axioms StarTreeGreenMinimax.budget_threshold_identity
+#print axioms StarTreeGreenMinimax.variational_minimax_lower_bound
+#print axioms StarTreeGreenMinimax.hub_zero_contradiction
