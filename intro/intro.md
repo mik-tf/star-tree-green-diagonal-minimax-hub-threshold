@@ -2,7 +2,7 @@
 title: "Why a branching hub waits for funding: an introduction to minimax Green's diagonals on star trees"
 description: "A plain-language introduction to the paper: on a discrete star network with grounded outer tips, every optimal placement leaves the central hub unfunded until a sharp total budget M_0, after which a uniform exponential law takes over."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Why a branching hub waits for funding"
 
 **Keywords.** resistor networks; discrete Green's function; star trees; minimax optimization; threshold phenomenon.
 
-*Version 1.0, 2026-12-30. Preprint. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837387](https://doi.org/10.5281/zenodo.25837387). Preprint. This text is licensed under CC BY 4.0.*
 
 # A resistor star with grounded tips {#sec.star}
 

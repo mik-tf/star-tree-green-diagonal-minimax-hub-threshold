@@ -2,7 +2,7 @@
 title: "Unequal-Arm k-Star Tree Green's Diagonal Minimax Hub Threshold and Complete Upper Regime"
 description: "For discrete unequal-arm k-star trees with grounded tips, we determine the exact hub-funding threshold M_0 below which every minimax vertex potential sets hub weight to zero, and solve the complete upper regime above M_0 in closed form with a uniform-exponential Green's kernel."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 05C50 (primary); 05C05, 15B48, 31C20, 90C47 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837387](https://doi.org/10.5281/zenodo.25837387). Preprint. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -366,7 +366,7 @@ Branching on a discrete star tree pushes at least one interior arm diagonal stri
 
 # Code and data {#sec.code}
 
-The Lean 4 formalization (`lean/`, with statement-only audit `lean/Challenge.lean`, axiom check `lean/AxiomsCheck.lean`, and compiled library `lean/StarTreeGreenMinimax/`), C99 certifier (`code/certify_star_minimax.c`, compiled across GCC 13.3 and GCC 15.2 with `-std=c99 -ffp-contract=off -mno-fma -fno-builtin`, producing `FMA=0` and byte-identical SHA-256 digests across `-O0`, `-O2`, and `-O1 -fsanitize=undefined` (`UBSan`; adding `-fsanitize=address` when virtual address space is unlimited)), Python checks and figure scripts (`code/verify.py`, `code/make_figures.py`), and archived verification logs (`results/`, including `results/boundary_scan.txt`) accompany this paper (`make check`, `make c99`, `make figures`, `make lean`). The code and data are archived at https://github.com/mik-tf/star-tree-green-diagonal-minimax-hub-threshold; the archived DOI is added in version 1.0.1.
+The Lean 4 formalization (`lean/`, with statement-only audit `lean/Challenge.lean`, axiom check `lean/AxiomsCheck.lean`, and compiled library `lean/StarTreeGreenMinimax/`), C99 certifier (`code/certify_star_minimax.c`, compiled across GCC 13.3 and GCC 15.2 with `-std=c99 -ffp-contract=off -mno-fma -fno-builtin`, producing `FMA=0` and byte-identical SHA-256 digests across `-O0`, `-O2`, and `-O1 -fsanitize=undefined` (`UBSan`; adding `-fsanitize=address` when virtual address space is unlimited)), Python checks and figure scripts (`code/verify.py`, `code/make_figures.py`), and archived verification logs (`results/`, including `results/boundary_scan.txt`) accompany this paper (`make check`, `make c99`, `make figures`, `make lean`). The code and data are archived at https://github.com/mik-tf/star-tree-green-diagonal-minimax-hub-threshold (DOI: 10.5281/zenodo.25837387).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

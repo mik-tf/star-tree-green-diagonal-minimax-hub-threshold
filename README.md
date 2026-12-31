@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25837387](https://doi.org/10.5281/zenodo.25837387))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837387.svg)](https://doi.org/10.5281/zenodo.25837387)
 
 On a discrete $k$-star tree $S(L_1, \dots, L_k)$ ($k \ge 3$, arm lengths $L_i \ge 2$) with grounded outer tips, this research paper determines the exact hub-funding threshold $M_0 = h (k-2)^2/(k-1) + k(k-3)$ (where $h = \sum_{i=1}^k (L_i - 2)$) for minimizing the maximum diagonal entry of $(L_D + \mathrm{diag}(w))^{-1}$ over nonnegative vertex potentials $w \ge 0$ of total budget $\sum_v w_v = M$, and solves the complete upper regime $M \ge M_0$ in closed form.
 
@@ -40,7 +42,7 @@ The compiled Lean 4 library (`lean/StarTreeGreenMinimax/`) builds cleanly with z
 
 ## Cite as
 
-Michaël Perreault, *Unequal-Arm k-Star Tree Green's Diagonal Minimax Hub Threshold and Complete Upper Regime*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Unequal-Arm k-Star Tree Green's Diagonal Minimax Hub Threshold and Complete Upper Regime*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
